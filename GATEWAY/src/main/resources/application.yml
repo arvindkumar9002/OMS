@@ -1,0 +1,32 @@
+server:
+  port: 8085
+spring:
+  application:
+    name: GATEWAY
+  cloud:
+    gateway:
+      routes :
+#        - id: AUTHSERVER
+#          uri: http://localhost:9090
+#          predicates:
+#            - PATH=/auth/**
+#        - id: EUREKA
+#          uri: http://localhost:9092
+#          predicates:
+#            - PATH=/eureka/**
+        - id: INVENTORYSERVICE
+          uri: http://localhost:9093
+          predicates:
+            - Path=/inventory/**
+#        - id: NOTIFICATIONSERVICE
+#          uri: http://localhost:9094
+#          predicates:
+#            - PATH=/notification/**
+#        - id: ORDERSERVICE
+#          uri: http://notification:9095
+#          predicates:
+#            - PATH=/order/**
+#        - id: PRODUCTSERVICE
+#          uri: http://localhost:9096
+#          predicates:
+#            - PATH=/product/**

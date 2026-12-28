@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="PRODUCTSERVICE" />
+        <module name="ORDERSERVICE" />
+        <module name="GATEWAY" />
+        <module name="NOTIFICATIONSERICE" />
+        <module name="INVENTORYSERVICE" />
+        <module name="CONFIGSERVER" />
+        <module name="EUREKA" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="APIGATEWAY" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="APIGATEWAY" options="-parameters" />
+      <module name="CONFIGSERVER" options="-parameters" />
+      <module name="EUREKA" options="-parameters" />
+      <module name="GATEWAY" options="-parameters" />
+      <module name="INVENTORYSERVICE" options="-parameters" />
+      <module name="NOTIFICATIONSERICE" options="-parameters" />
+      <module name="ORDERSERVICE" options="-parameters" />
+      <module name="PRODUCTSERVICE" options="-parameters" />
+    </option>
+  </component>
+</project>
